@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"/><title>PesoWin V2</title><link rel="stylesheet" href="style.css"/></head>
+<body>
+<div id="authModal" class="modal"><div class="modal-card auth-card"><h2>💰 PesoWin</h2><p>Register or Login</p>
+<input id="username" placeholder="Username"><input id="password" type="password" placeholder="Password">
+<div class="auth-buttons"><button class="gold-btn" onclick="registerUser()">Register (+₱500)</button><button class="green-btn" onclick="loginUser()">Login</button></div><p id="authMsg"></p></div></div>
+<aside class="sidebar"><div class="logo">💰 PesoWin</div><nav>
+<button onclick="openDepositModal()">Deposit</button><button onclick="openWithdrawModal()">Withdraw</button><button onclick="showTransactions()">Transactions</button><button onclick="logout()">Logout</button></nav></aside>
+<main class="main-content"><header class="topbar"><div class="wallet-box">Wallet: <span id="balance">₱0</span></div></header>
+<section class="games-grid">
+<div class="game-card"><h3>🎰 Slot 7</h3><input id="slotBet" type="number"><button onclick="playSlot()">Play</button></div>
+<div class="game-card"><h3>🎲 Dice</h3><select id="diceChoice"><option>HIGH</option><option>LOW</option></select><input id="diceBet" type="number"><button onclick="playDice()">Play</button></div>
+<div class="game-card"><h3>🎡 Roulette</h3><select id="rouletteChoice"><option>Red</option><option>Black</option><option>Green</option></select><input id="rouletteBet" type="number"><button onclick="playRoulette()">Play</button></div>
+<div class="game-card"><h3>🎨 Color</h3><select id="colorChoice"><option>Red</option><option>Blue</option><option>Yellow</option><option>Green</option></select><input id="colorBet" type="number"><button onclick="playColor()">Spin</button></div>
+</section><div id="gameResult"></div></main>
+<div id="depositModal" class="modal hidden"><div class="modal-card"><input id="depositAmount" type="number"><button onclick="submitDeposit()">Submit</button><button onclick="closeDepositModal()">Close</button></div></div>
+<div id="withdrawModal" class="modal hidden"><div class="modal-card"><input id="withdrawAmount" type="number"><button onclick="submitWithdrawal()">Submit</button><button onclick="closeWithdrawModal()">Close</button></div></div>
+<script src="script.js"></script></body></html>
